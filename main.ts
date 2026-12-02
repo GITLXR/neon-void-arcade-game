@@ -27,6 +27,9 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 console.log('NEON VOID');
+const flightControls = 'Move with WASD, arrow keys, or the mouse. Hold Space or the left mouse button to fire.';
+const sessionControls = 'Press Enter or left-click to start or restart, P to pause or resume, and M to toggle sound.';
+console.log(`NEON VOID — ${flightControls} ${sessionControls}`);
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(out, { recursive: true });

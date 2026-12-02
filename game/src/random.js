@@ -1,7 +1,9 @@
 export function seededRandom(seed) {
-  let value = Number(seed) >>> 0;
+  let state = Number(seed) >>> 0;
+
   return () => {
-    value = (Math.imul(value,1664525) + 1013904223) >>> 0;
-    return value / 4294967296;
+    const product = Math.imul(state, 1664525);
+    state = (product + 1013904223) >>> 0;
+    return state / 4294967296;
   };
 }
