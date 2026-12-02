@@ -1,5 +1,9 @@
 # NEON VOID
 
+[![make.fun 路 best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/GITLXR/neon-void-arcade-game/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/GITLXR/neon-void-arcade-game/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+
 Fly a lone interceptor through the Eclipse Belt. Three drone formations share the sky: Wraiths peel off in arcs, Mantises weave across your path, and armored Bastions fire paired shots. Clear every drone to advance. Each wave brings more ships and higher speeds, and every fifth wave has elite armor.
 
 | Action | Control |
